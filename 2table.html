@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table HTML</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f9f9f9;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+
+        table {
+            width: 80%;
+            margin: auto;
+            border-collapse: collapse;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            background-color: #ffffff;
+        }
+
+        thead {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        th,
+        td {
+            padding: 12px 20px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        td:first-child {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Table in HTML</h1>
+
+
+    <table>
+        <!-- head of the table -->
+        <thead>
+            <!-- table row -->
+            <tr>
+                <!-- table header -->
+                <th>Name</th>
+                <th>Role</th>
+                <th>salary</th>
+            </tr>
+        </thead>
+        <!-- body of the table -->
+        <tbody>
+            <tr>
+                <!-- table data -->
+                <td>Harry</td>
+                <td>Software developer</td>
+                <td>$7</td>
+            </tr>
+            <tr>
+                <!-- table data -->
+                <td>prince</td>
+                <td> developer</td>
+                <td>$70</td>
+            </tr>
+            <tr>
+                <!-- table data -->
+                <td>kumar</td>
+                <td>Software healper</td>
+                <td>$0.7</td>
+            </tr>
+            <tr>
+                <!-- table data -->
+                <td>samrat</td>
+                <td>AI developer</td>
+                <td>$90</td>
+            </tr>
+            <tr>
+                <td>instute</td> <!-- if i am not saying coilspan then by default it take only one space -->
+                <td coispan="2">king</td>
+
+            </tr>
+        </tbody>
+    </table>
+
+
+</body>
+
+</html>
